@@ -33,6 +33,7 @@ Newsletters are a good way to get ideas about how to work, learn and think bette
 ## Note-Taking and Knowledge Management
 
 - [Forte Labs by Tiago Forte](https://fortelabs.com/) - Personal knowledge management and the *Building a Second Brain* method.
+- [LearnX](https://learnx.pro) - AI exam prep and quiz generator that turns PDFs, lecture slides, and class notes into exam-style practice quizzes with spaced repetition and a personalized study plan (free to start).
 
 ## Mindful Productivity
 
